@@ -1,6 +1,20 @@
-# 💫 About Me:
-👋 Hi, I'm Gabriel<br>🎓 Computer Science Student at Toulouse III University (UT3)<br>🤖 Main Project – Discord Game Bot<br>• Designed and built a feature-rich bot with a large SQL database <br>• Handles complex game mechanics and has many active users.<br>🚀 Curious by nature and passionate about understanding how complex systems work — from game mechanics and backend development to the world of cryptocurrencies and decentralized technologies.
+### $ whoami
 
+- **Name:** Gabriel
+- **Role:** Software Sciences Master's Student @ Université de Toulouse (UT3)
+- **Focus:** Systems Engineering, Backend Architecture, Distributed Protocols
+
+```bash
+$ cat projects.txt
+- Bitthune       : Blockchain protocol from scratch in C (PoW, UTXO, Merkle trees, ECDSA)
+- Discord Bot    : Production-ready bot (22k members) with SQL-backed game engine (~1k active users)
+- chain-my-vote  : Decentralized voting app on Ethereum Sepolia (EIP-4337 Paymaster, ZKP)
+
+$ cat tech_stack.txt
+- Languages : C · Python · Java · OCaml · Bash · SQL
+- Systems   : Linux · TCP/IP Sockets · Git · Make · GDB
+- Web3/Sec  : OpenSSL · UTXO · Proof-of-Work · Solidity · ZKP
+```
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/eqpbkVJJ) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/gabriel-mazet) 
